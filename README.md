@@ -1,46 +1,55 @@
-🎄 Christmas & New Year 2027 | Interactive Greeting Card
-Interaktivna božićna i novogodišnja čestitka OŠ Ivana Gundulića sa snijegom, vatrometom i 3D animacijama za 2027. godinu.
+🎄 Božićna i novogodišnja čestitka 2027.
+✨ Malo božićne čarolije iz Osnovne škole Ivana Gundulića u Zagrebu
 
+Dobro došli u našu interaktivnu božićnu i novogodišnju čestitku!
 
-✨ A Little Christmas Magic from Ivan Gundulić Primary School, Zagreb
+Ova digitalna čestitka spaja kreativnost, tehnologiju i blagdanski duh kako bismo na poseban način proslavili Božić i zajedno zakoračili u 2027. godinu.
 
-Welcome to our interactive Christmas and New Year greeting card!
+🎁 Što čestitka omogućuje?
+❄️ Animirani snijeg koji stvara pravi zimski ugođaj.
+🎄 Interaktivnu božićnu jelku s ukrasima koje možete dodirnuti.
+🎁 Božićna iznenađenja skrivena među ukrasima i poklonima.
+🎆 Vatromet i svjetlucave efekte koji donose novogodišnju čaroliju.
+✨ 3D animacije izrađene uz pomoć biblioteke Three.js.
+🌟 Poseban efekt dobrodošlice 2027. godini, u kojem svjetlucave čestice oblikuju broj 2027.
+🔗 Mogućnost dijeljenja čestitke s prijateljima i obitelji.
+📱 Prilagodljiv prikaz na računalima, tabletima i mobilnim uređajima.
+💌 Kome je čestitka namijenjena?
 
-This festive digital experience brings together creativity, technology, and holiday spirit to celebrate Christmas and welcome 2027.
+Čestitka je posvećena svim našim učenicima, njihovim roditeljima, učiteljima, djelatnicima škole, kolegama, suradnicima, partnerima, donatorima i svim prijateljima naše škole.
 
-🎁 Features
-❄️ Animated snowfall
-🎄 Interactive Christmas tree with clickable ornaments
-🎆 Festive fireworks and sparkling effects
-✨ 3D animations powered by Three.js
-🌟 Special animated 2027 celebration
-🔗 Share greeting card functionality
-📱 Responsive design for desktop and mobile devices
-💌 Holiday Message
+Neka nam blagdani donesu mir, radost i zajedništvo, a nova godina mnogo prilika za učenje, suradnju, kreativnost i ostvarenje snova.
 
-This greeting card is dedicated to our students, parents, teachers, school staff, colleagues, partners, supporters, donors, and everyone who is part of our school community.
-
-Holiday greetings from:
+Blagdansku čestitku upućuje:
 
 Robin Rašperger
-Principal, Ivan Gundulić Primary School
-Zagreb, Croatia
+Ravnatelj Osnovne škole Ivana Gundulića
+Zagreb
 
-💻 Technologies
-HTML5
-CSS3
-JavaScript
-Three.js
-WebGL
-🎨 About the Project
+💻 Korištene tehnologije
 
-This interactive greeting card demonstrates how creativity and modern web technologies can transform a traditional holiday message into an engaging digital experience.
+Za izradu interaktivne čestitke korištene su sljedeće web-tehnologije:
 
-Created with the assistance of generative AI and inspired by the spirit of learning, creativity, and innovation.
+HTML5 za strukturu i sadržaj.
+CSS3 za dizajn i vizualne efekte.
+JavaScript za interaktivnost i animacije.
+Three.js za 3D grafičke efekte.
+WebGL za prikaz grafike u web-pregledniku.
+🎨 O projektu
 
-❤️ Made with Christmas Spirit
+Ova interaktivna čestitka primjer je kako kreativnost, suvremene web-tehnologije i generativna umjetna inteligencija mogu tradicionalnu blagdansku poruku pretvoriti u zanimljivo digitalno iskustvo.
 
-Ivan Gundulić Primary School
-Zagreb, Croatia
+Projekt je nastao istraživanjem pristupa Vibe Coding, koji omogućuje razvoj digitalnih sadržaja i aplikacija kroz suradnju čovjeka i umjetne inteligencije.
 
-🎄 Merry Christmas & Happy New Year 2027! ✨
+Cilj je pokazati kako tehnologija može biti alat za kreativno izražavanje, povezivanje ljudi i stvaranje novih digitalnih iskustava.
+
+❤️ Izrađeno s ljubavlju i blagdanskim duhom
+
+Osnovna škola Ivana Gundulića
+Zagreb, Hrvatska
+
+🎄 Sretan Božić i sretna nova 2027. godina! ✨
+
+Ideja, koncept i digitalna realizacija:
+Vjera Barbir Alavanja, učiteljica informatike
+OŠ Ivana Gundulića, Zagreb
